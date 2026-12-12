@@ -1,30 +1,34 @@
-# NETSHIELD
+# NetShield
 
 **Stay Alert. Stay Protected.**
 
-NetShield is a Cybersecurity Awareness Platform for Identifying and Understanding Digital Threats.
+NetShield is a Cybersecurity Awareness Platform designed to help users identify, understand, and respond to common digital threats.
 
-**Academic project title:** NetShield – A Cybersecurity Awareness Platform for Identifying Phishing, Digital Arrest Scams and Malicious Applications.
+**Academic Project Title:** NetShield – A Cybersecurity Awareness Platform for Identifying Phishing, Digital Arrest Scams and Malicious Applications.
 
-The platform provides preliminary, browser-local awareness checks for phishing, digital arrest scams, deceptive URLs and potentially risky Android applications.
+The platform provides preliminary, browser-local awareness checks for phishing messages, digital arrest scams, deceptive URLs, and potentially risky Android applications.
 
 ## Features
 
-- Message, URL and application-safety scanners
-- Centralized heuristic risk scoring and evidence reporting
-- Printable and copyable scan reports
-- Local scan history with JSON/CSV export and backup import
-- Threat intelligence summaries based only on saved browser data
-- Awareness articles, cybersecurity quiz and personal safety checklist
-- Before/after personal awareness assessments with topic feedback
-- Voluntary, anonymous community survey stored only in the current browser
-- Detection testing lab with computed precision, recall and accuracy on a labeled fictional dataset
-- Project impact dashboard separating technical use, personal learning and local survey participation
-- India cybercrime help centre with official links and immediate response guidance
-- India-specific official reporting resources
-- Responsive desktop and mobile interface with persistent light/dark themes
+- Message Analyzer for identifying suspicious messages and potential scams.
+- URL Analyzer for evaluating suspicious and potentially deceptive links.
+- App Safety Analyzer for understanding potentially risky Android application permissions.
+- Centralized heuristic risk scoring with evidence and explanations.
+- Risk classifications with actionable safety recommendations.
+- Printable and copyable scan reports.
+- Local scan history with JSON/CSV export and backup import.
+- Threat intelligence summaries based on saved browser data.
+- Cybersecurity awareness articles and learning resources.
+- Interactive cybersecurity quiz and personal safety checklist.
+- Before-and-after personal awareness assessments with topic feedback.
+- Voluntary anonymous community survey stored in the current browser.
+- Detection testing lab with computed precision, recall, and accuracy using a labeled fictional dataset.
+- Project impact dashboard separating technical usage, personal learning, and survey participation.
+- India cybercrime help centre with official reporting links and response guidance.
+- Responsive desktop and mobile interface.
+- Persistent light and dark themes.
 
-## Technology
+## Technology Stack
 
 - React 19
 - TypeScript
@@ -33,49 +37,119 @@ The platform provides preliminary, browser-local awareness checks for phishing, 
 - Tailwind CSS
 - Recharts
 - Lucide React
-- Lightweight CSS transitions and animations
+- CSS transitions and animations
 
-## Development
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kishorep016-jpg/NetShield.git
+```
+
+Navigate into the project:
+
+```bash
+cd NetShield
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite.
+Open the local URL provided by Vite in your browser.
 
-## Production build
+## Production Build
+
+Generate the production build:
 
 ```bash
 npm run build
+```
+
+Preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-The deployable output is created in `dist/`.
+The production-ready files are generated inside the `dist/` directory.
 
-## Automated testing
+## Automated Testing
+
+Install Playwright Chromium:
 
 ```bash
 npx playwright install chromium
+```
+
+Run the automated tests:
+
+```bash
 npm test
+```
+
+View the Playwright report:
+
+```bash
 npx playwright show-report
 ```
 
-The Playwright configuration starts the production preview server, runs Chromium tests and retains traces/screenshots for failures.
+The Playwright configuration starts the production preview server and runs the configured Chromium tests.
 
-## Deploying to Vercel
+## Deployment
 
-1. Import the project into Vercel.
-2. Use `npm run build` as the build command.
-3. Use `dist` as the output directory.
-4. The included `vercel.json` rewrites browser routes to `index.html`.
+NetShield can be deployed using Vercel.
 
-No environment variables or API keys are required.
+1. Import the GitHub repository into Vercel.
+2. Select Vite as the framework if automatic detection does not work.
+3. Set the build command to `npm run build`.
+4. Set the output directory to `dist`.
+5. Deploy the application.
 
-## Privacy and limitations
+The project includes a `vercel.json` configuration for handling browser routes.
 
-Scanned content is analyzed locally in the browser and is not sent to an external AI or threat-intelligence service. History and preferences are stored in browser LocalStorage. Clear or export these values from Settings.
+No external API keys or environment variables are required for the browser-local features.
 
-NetShield uses transparent heuristics, not verified malware scanning or legal advice. A low score does not prove authenticity, and a high score does not prove malicious intent. URL inspection does not fetch or open submitted addresses.
+## Privacy and Limitations
 
-Survey responses and impact data are local to the current browser and are not shared across participants. Detection-lab metrics apply only to the fixed, curated examples and threshold shown in the lab; they are not real-world accuracy claims.
+- Submitted messages and URLs are analyzed locally in the browser.
+- Scanned content is not sent to an external AI or threat-intelligence service.
+- Scan history and preferences are stored in browser LocalStorage.
+- Users can export or clear locally stored information through the available settings.
+- Community survey responses are stored only in the current browser and are not automatically shared with other participants.
+- Detection-lab metrics apply only to the fixed, curated examples and configured threshold. They should not be interpreted as real-world detection accuracy.
+- NetShield uses transparent heuristic-based analysis. It is not a verified malware scanner, antivirus product, or legal advisory service.
+- A low risk score does not guarantee that a message or website is safe. A high score does not independently prove malicious intent.
+- URL inspection does not fetch or open submitted addresses.
+
+## Academic Project
+
+**Project:** NetShield – Cybersecurity Awareness Platform
+
+**Domain:** Computer Science and Engineering
+
+**Focus Areas:**
+
+- Phishing awareness
+- Digital arrest scam awareness
+- Malicious application awareness
+- Cybersecurity education
+- Online safety and responsible digital behaviour
+
+**Tagline:** Stay Alert. Stay Protected.
